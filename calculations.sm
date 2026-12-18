@@ -4,7 +4,7 @@
   <settings ppi="120">
     <identity>
       <id>25f0c99b-34e7-4c95-ac8a-1b68da566f40</id>
-      <revision>8</revision>
+      <revision>9</revision>
     </identity>
     <calculation>
       <precision>4</precision>
@@ -737,6 +737,19 @@
         </result>
       </math>
     </region>
+    <region left="225" top="1161" width="110" height="41" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">R.D.θJA</e>
+          <e type="operand">60</e>
+          <e type="operand" style="unit">°C</e>
+          <e type="operand" style="unit">W</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
     <region left="0" top="1170" width="103" height="23" color="#000000" fontSize="10" isBreakable="false">
       <text lang="eng" fontFamily="Arial" fontSize="10">
         <content>
@@ -753,6 +766,39 @@
           <e type="operator" args="2">*</e>
           <e type="operator" args="2">:</e>
         </input>
+      </math>
+    </region>
+    <region left="0" top="1197" width="228" height="29" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">P.D.cond</e>
+          <e type="operand">V.D.fwd</e>
+          <e type="operand">I.D.mean</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.5</e>
+          <e type="operand" style="unit">W</e>
+          <e type="operator" args="2">*</e>
+        </result>
+      </math>
+    </region>
+    <region left="0" top="1224" width="204" height="29" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">ΔT.D</e>
+          <e type="operand">P.D.cond</e>
+          <e type="operand">R.D.θJA</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <contract>
+          <e type="operand" style="unit">°C</e>
+        </contract>
+        <result action="numeric">
+          <e type="operand">30</e>
+        </result>
       </math>
     </region>
   </regions>
